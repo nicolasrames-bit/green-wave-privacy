@@ -34,7 +34,7 @@
   <p>Green Wave ("the game", package name <code>app.greenwave.game</code>) is published by Green Wave ("we"). You can reach us at <a href="mailto:greenwavelights@gmail.com">greenwavelights@gmail.com</a>.</p>
 
   <h2>Data we collect</h2>
-  <p>Only if a player uses the optional daily leaderboard (see "Leaderboard" below): a made-up nickname, the daily results the player posts, an optional country flag, and a random anonymous ID. Nothing is collected if the leaderboard is never opened. The game has no sign-up, no login and no password. We never ask for your name, email address, contacts, photos or precise location.</p>
+  <p>Only if a player uses the optional daily leaderboard (see "Leaderboard" below): a made-up nickname, the daily results the player posts, and a random anonymous ID. Nothing is collected if the leaderboard is never opened. The game has no sign-up, no login and no password. We never ask for your name, email address, contacts, photos or precise location.</p>
 
   <h2>Data stored on your device</h2>
   <p>Your progress (stars, daily challenge results, endless scores) and your settings are saved on your device only. They are not sent to us, except the daily results posted to the leaderboard if the player opens it. Uninstalling the game, or clearing its data in Android settings, deletes them.</p>
@@ -60,11 +60,10 @@
 
   <h2>Leaderboard</h2>
   <p>The daily leaderboard is optional and is opened by the player. To use it the player picks a nickname. Nicknames must be made up: the game asks players never to use a real name or contact details, rejects nicknames that contain contact details or offensive words, and lets players report a name, which then disappears from the reporter's boards and is reviewed by us.</p>
-  <p>If the player uses the leaderboard, the following is stored online with Google Firebase (Authentication and Cloud Firestore), where other players can see the nickname, flag and results:</p>
+  <p>If the player uses the leaderboard, the following is stored online with Google Firebase (Authentication and Cloud Firestore), where other players can see the nickname and results:</p>
   <table>
     <tr><th>Data</th><th>What it is</th></tr>
     <tr><td>Nickname</td><td>Chosen by the player, 3 to 16 characters.</td></tr>
-    <tr><td>Country flag</td><td>Optional and off by default. Only a two-letter country code taken from the phone's language setting is stored, never a location.</td></tr>
     <tr><td>Daily results</td><td>The average wait of each daily challenge the player posts, and the date.</td></tr>
     <tr><td>Anonymous ID</td><td>A random ID created by Firebase when the leaderboard is first opened. It is not linked to an email, a name or the advertising ID.</td></tr>
     <tr><td>Friends group code</td><td>A six-character code, if the player creates or joins a friends group. Players in a group can see each other's nicknames and results.</td></tr>
